@@ -1,8 +1,8 @@
-// SMART PARKING SYSTEM // PROJEK AKHIR EMBEDDED SYSTEM // Wiratirta Tuhu Alirkahuripan (245150300111017)
-#include <Wire.h>                                       // Rafael Prima Sirait          (245150300111018)
-#include <LiquidCrystal_I2C.h>                          // M. Musawwirul Husna          (245150300111021)
-#include <Servo.h>                                      // Dillon Imtitsal Pratama      (245150300111026)
-#include <avr/wdt.h>                                    // I Gede Tio Pradipta Jasapada (245150307111028)
+// SMART PARKING SYSTEM // PROJEK AKHIR EMBEDDED SYSTEM // Wiratirta Tuhu Alirkahuripan
+#include <Wire.h>                                       // Rafael Prima Sirait
+#include <LiquidCrystal_I2C.h>                          // M. Musawwirul Husna
+#include <Servo.h>                                      // Dillon Imtitsal Pratama
+#include <avr/wdt.h>                                    // I Gede Tio Pradipta Jasapada
 
 // Inisialisasi LCD I2C
 LiquidCrystal_I2C lcd(0x27, 16, 2);
